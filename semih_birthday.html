@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday, Semih 🎂</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #ffe9f0, #f0f4ff);
+      color: #333;
+    }
+
+    .card {
+      background: #ffffffcc;
+      backdrop-filter: blur(10px);
+      padding: 32px 28px;
+      max-width: 650px;
+      width: 90%;
+      border-radius: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      background: #ffd6e8;
+      border-radius: 50%;
+      top: -60px;
+      left: -40px;
+      opacity: 0.5;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 160px;
+      height: 160px;
+      background: #d9e4ff;
+      border-radius: 50%;
+      bottom: -80px;
+      right: -40px;
+      opacity: 0.5;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: #777;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .wish {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      text-align: left;
+      margin: 0 auto 20px;
+      position: relative;
+      z-index: 1;
+      white-space: pre-line;
+    }
+
+    .footer {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .highlight {
+      font-weight: 600;
+    }
+
+    .balloon {
+      position: absolute;
+      width: 18px;
+      height: 26px;
+      border-radius: 50%;
+      background: #ffadc6;
+      opacity: 0.7;
+      animation: float 8s linear infinite;
+    }
+
+    .balloon:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .balloon:nth-child(2) { left: 30%; animation-delay: 2s; background: #ffd27f; }
+    .balloon:nth-child(3) { left: 50%; animation-delay: 4s; background: #9fd5ff; }
+    .balloon:nth-child(4) { left: 70%; animation-delay: 1s; background: #baffc4; }
+    .balloon:nth-child(5) { left: 85%; animation-delay: 3s; background: #ffbdf2; }
+
+    @keyframes float {
+      0% { bottom: -40px; transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-50px) translateX(5px); }
+      100% { bottom: 110%; transform: translateY(-100px) translateX(-5px); }
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 24px 18px; }
+      h1 { font-size: 1.7rem; }
+      .wish { font-size: 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <div class="card">
+    <h1>Happy Birthday, Semih 🎉</h1>
+    <p class="subtitle">Wishing you a peaceful and beautiful year ahead.</p>
+
+    <p class="wish">
+On your birthday, I wish you not just happiness, but a deep and lasting peace
+(the kind that stays with you even when life feels heavy) 😇. I hope this new year
+brings healing to the places that need it, clarity where things have felt uncertain,
+and light to every corner that once seemed dark. This year you will be surrounded
+by people who appreciate your kindness, understand your soul, and reflect back
+the love and warmth you so freely give.
+    </p>
+
+    <p class="footer">
+      With love,<br>
+      <span class="highlight">Na</span>
+    </p>
+  </div>
+</body>
+</html>
